@@ -53,12 +53,12 @@ Tenho iniciativa para pesquisar, aprender novas tecnologias e resolver problemas
 
 **Plataforma web de ferramentas para criação, edição e publicação de conteúdo digital.**
 
-O LoopingBR é um projeto pessoal em desenvolvimento que surgiu da necessidade de simplificar a publicação de vídeos no YouTube. A proposta evoluiu de um aplicativo desktop para uma plataforma web que reúne ferramentas de criação de conteúdo em um ambiente integrado.
+O LoopingBR é um projeto pessoal em desenvolvimento que reúne ferramentas para criadores de conteúdo em uma plataforma web integrada. A proposta é simplificar a edição de vídeos, automatizar publicações e facilitar a criação de páginas personalizadas, utilizando inteligência artificial e serviços em nuvem para centralizar essas atividades em um único ambiente.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kfeernandesk/loopingbr-publisher-portfolio/main/docs/imagens/inicio.png" alt="Tela da versão inicial do LoopingBR Publisher para desktop" width="800">
+  <img src="./loopingbr-landing.webp" alt="Página inicial da plataforma web LoopingBR" width="800">
   <br>
-  <sub>Versão inicial do Publisher para desktop — ponto de partida da evolução do LoopingBR para a web.</sub>
+  <sub>Página inicial do LoopingBR — plataforma web em desenvolvimento.</sub>
 </div>
 
 ### 🧩 Ferramentas e funcionalidades
