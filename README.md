@@ -41,7 +41,7 @@
 
 ---
 
-## 👋 Sobre mim
+## Sobre mim
 
 Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul. Além da formação acadêmica, desenvolvo meus conhecimentos na prática com o LoopingBR, projeto pessoal que me permite explorar diferentes etapas do desenvolvimento de software.
 
@@ -49,7 +49,7 @@ Ao longo do projeto, venho adquirindo conhecimentos em integração de APIs, ban
 
 Tenho iniciativa para pesquisar, aprender novas tecnologias e resolver problemas. Minha experiência de dois anos com atendimento ao cliente e rotinas operacionais também contribuiu para desenvolver minha comunicação, responsabilidade, organização e trabalho em equipe.
 
-## 🚀 Projeto em destaque — LoopingBR
+## Projeto em destaque — LoopingBR
 
 **Plataforma web de ferramentas para criação, edição e publicação de conteúdo digital.**
 
